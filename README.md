@@ -1,10 +1,57 @@
 # 🚀 MX Player Downloader Bot
 
+<p align="center">
+  <img src="https://img.shields.io/github/stars/DKBOTZPROJECT/MX-Player-Downloader-Bot?style=for-the-badge&logo=github&color=yellow" />
+  <img src="https://img.shields.io/github/forks/DKBOTZPROJECT/MX-Player-Downloader-Bot?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/github/watchers/DKBOTZPROJECT/MX-Player-Downloader-Bot?style=for-the-badge&logo=github&color=blue" />
+  <img src="https://img.shields.io/github/issues/DKBOTZPROJECT/MX-Player-Downloader-Bot?style=for-the-badge&logo=github&color=red" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/last-commit/DKBOTZPROJECT/MX-Player-Downloader-Bot?style=flat-square" />
+  <img src="https://img.shields.io/github/repo-size/DKBOTZPROJECT/MX-Player-Downloader-Bot?style=flat-square" />
+  <img src="https://img.shields.io/github/license/DKBOTZPROJECT/MX-Player-Downloader-Bot?style=flat-square" />
+</p>
+
 MX Player Downloader Bot Is A Powerful Telegram Bot That Allows Users To Easily Download Videos From MX Player. Simply Send The Video Link, And The Bot Will Automatically Fetch And Upload It To Telegram.
 
-## Repository Maintenance Notice
+---
 
-This Repository Is No Longer Actively Maintained, As MX Player Has Been Integrated Into Amazon. Therefore, No Further Updates Or Maintenance Are Expected.
+## 📅 Last Modified
+
+**🗓️ Date:** 1 January 2027
+
+🚀 This Is The Final Update To This Repository. Thank You For Showing Interest In This Project!
+
+🆓 This Project Is Completely Free To Use. I Have Tested Everything, And The Bot Was Working Fine During My Last Testing.
+
+⚠️ However, I Believe This Repository May Stop Working In The Future Because MX Player Has Been Integrated Into Amazon.
+
+📚 **Disclaimer:** This Project Was Created For Educational Purposes Only.
+
+---
+
+## ❤️ A Personal Note
+
+🙏 Thank You For Visiting This Repository And Showing Interest In My Project!
+
+💡 I Created This Project To Learn, Experiment, And Share Something Useful With The Developer Community.
+
+🧪 I Have Tested The Bot, And It Was Working Fine During My Last Testing. However, I Cannot Guarantee Its Future Compatibility.
+
+⭐ If You Find This Project Useful, Consider Giving It A Star. It Really Means A Lot!
+
+❤️ Thanks For Being Here!
+
+---
+
+## ⚠️ Repository Maintenance Notice
+
+🚫 This Repository Is No Longer Actively Maintained, As MX Player Has Been Integrated Into Amazon.
+
+🔧 Therefore, No Further Updates, Bug Fixes, Or Maintenance Are Expected.
+
+🙏 Thank You For Your Understanding And Support!
 
 ## ✨ Features
 
@@ -231,11 +278,23 @@ Download Speed Basically Depends On 2 Factors:<br>
 <details><summary>👨‍💻 By Developer</summary>
 <p>
 
-- Iski Speed Ka Issue Indian Server Use Karne Se Fix Ho Jaayega Pata Nahi Yesa Kyu Hai Mujhko Baad Me Time Milega To Me Iske Upper Ek Baar Kaam Karunga Solve Karne Ki Kosis Karunga. 
+Hey Everyone! 👋
 
-- Jo API isme Use Kiya Hu Vah Local Server Par Run Ho Raha Hai isliye Jyda Requests Mat Dalana. Baad Me isko Other Server Par Daal Dunga.
+First Of All, Thank You So Much For Visiting This Repository And Taking An Interest In My Project. ❤️
 
-- Agar Bot Me Koi Issues Ho To Mere Support Group Ya Github ke Issues Me Daal Sakte Ho.
+I Created This Project With The Intention Of Learning, Experimenting, And Sharing Something Useful With The Developer Community.
+
+It Was A Great Experience Building This Project, And I Truly Appreciate Everyone Who Used It, Supported It, Or Gave It A Star. ⭐
+
+Unfortunately, Due To Changes In The MX Player Platform And Its Integration With Amazon, The Future Compatibility Of This Project Is Uncertain. I Cannot Guarantee That It Will Continue Working.
+
+Although I Am No Longer Actively Maintaining This Repository, I Am Happy That I Got The Opportunity To Build And Share It With All Of You.
+
+**A Small Request:** If You Found This Project Helpful, Please Consider Giving This Repository A ⭐ Star. Your Support And Appreciation Mean A Lot To Me!
+
+Thank You For Being Part Of This Journey. 🙏
+
+**By DKBOTZ ❤️**
 
 </p>
 </details>
