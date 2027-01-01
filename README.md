@@ -127,8 +127,8 @@ This Bot Uses An API To Fetch MX Player Data. By Default, A **Shared API key** i
 
 | Plan | Price | What You Get |
 | ---- | ----- | ------------ |
-| 🔥 **Pro API V2 (Full Package)** | **₹499** | Full Setup Guide, Complete installation & Configuration Support, Easy Setup & Run Process, Warranty Support, No Hidden Code, Ready-To-Use Solution |
-| 🔑 **API Key Only** | **₹400** (♾️ Lifetime) | API Key Only, One-Time Payment, Permanent Use |
+| 🔥 **Pro API V2 (Full Package)** | **₹399** | Full Setup Guide, Complete installation & Configuration Support, Easy Setup & Run Process, Warranty Support, No Hidden Code, Ready-To-Use Solution |
+| 🔑 **API Key Only** | **₹200** (♾️ Lifetime) | API Key Only, One-Time Payment, Permanent Use |
 
 ### 🛒 How To Buy
 
